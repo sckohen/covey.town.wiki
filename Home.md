@@ -47,12 +47,14 @@ As a presenter, I want to host meetings with an audience.
   * Prioritize the video of the private space host.
 * The audience can raise a hand to ask questions
   * Implement a front-end system to enable participants to raise their hands.
+***
 As a presenter, I want presentations to be distraction-free.
 * I can control who is allowed to speak
   * Provide access controls to the host to kick/mute people.
 * People are not running around outside the presentation space (or at least I can’t see them)
   * Don’t show people outside of the space.
 * Consider allowing users outside of space to see inside (but not see video/audio).
+***
 As a presenter, I want to be able to manage access to a meeting (private meetings).
 * I can select the audience that can join my room (but don’t have to)
   * Allow presenters to add users to a whitelist of those who can access the room.
@@ -66,6 +68,7 @@ As a presenter, I want to be able to manage access to a meeting (private meeting
   * Prevent them from coming back even if there is no whitelist (blacklist/ban)
 * Notify people on my whitelist which room I am presenting in
   * Set up a player notification system.
+***
 As a presenter, I want to be able to control the flow of my presentation.
 * I can select who has permission to speak or share their screen within my private space
   * Implement meeting permissions.
