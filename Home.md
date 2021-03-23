@@ -14,7 +14,7 @@ We are interested in developing this feature because with the current functional
 | 4 	| As a presenter, I want to be able to control the flow of my presentation.          	|                     	|
 
 ## High-Level Architecture
-![Architecture Diagram](https://imgur.com/1d3R54w)
+[Architecture Diagram](https://i.imgur.com/1d3R54w.png)
 ### A backend meeting component that keeps track of:
 * What meetings are occurring
 * Who is hosting a particular private space
