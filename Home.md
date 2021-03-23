@@ -7,12 +7,12 @@ We are interested in developing this feature because with the current functional
 
 ## User stories and acceptance criteria:
  
-| # 	| User Story                                                                         	| Acceptance Criteria 	|
-|---	|------------------------------------------------------------------------------------	|---------------------	|
-| 1 	| As a presenter, I want to host meetings with an audience.                          	| * My conditions of satisfaction are * I can claim a space.* The private space is easy to find * My audience can access the space * My audience can always see and hear me * The audience can raise a hand to ask questions |
-| 2 	| As a presenter, I want my presentations to be distraction-free.                    	|                     	|
-| 3 	| As a presenter, I want to be able to manage access to a meeting (private meeting). 	|                     	|
-| 4 	| As a presenter, I want to be able to control the flow of my presentation.          	|                     	|
+| # 	| User Story                                                                         	| Acceptance Criteria                                                                                                                                                                                                	|
+|---	|------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| 1 	| As a presenter, I want to host meetings with an audience.                          	| My conditions of satisfaction are: I can claim a space. The private space is easy to find My audience can access the space My audience can always see and hear me  The audience can raise a hand to ask questions   	|
+| 2 	| As a presenter, I want my presentations to be distraction-free.                    	| My conditions of satisfaction are: I can control who is allowed to speak. People are not running around outside the presentation space (or at least I can’t see them)                                               	|
+| 3 	| As a presenter, I want to be able to manage access to a meeting (private meeting). 	| My conditions of satisfaction are: I can select the audience that can join my room (but don’t have to) I can remove people from the presentation space. Notify people on my whitelist which room I am presenting in 	|
+| 4 	| As a presenter, I want to be able to control the flow of my presentation.          	| My conditions of satisfaction are: I can select who has permission to speak or share their screen within my private space I can give other people permission to host.                                               	|
 
 ## High-Level Architecture
 ![Architecture Diagram](https://i.imgur.com/1d3R54w.png)
