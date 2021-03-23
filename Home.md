@@ -2,6 +2,7 @@ This repo is forked from neu-se/covey.town and aims to add the functionality of 
 
 ## Problem Statement
 Our proposal aims to solve the problem of maintaining communications between presenters and their audience. We seek to address issues by creating private spaces where communication is always enabled for the host/presenter (rather than communications being enabled based on proximity.) These spaces would permit control over the space to the presenter, such as the ability to present or the ability to remove distractions from inside the private space. Example uses for this feature are private meetings, classes, and presentations.
+
 We are interested in developing this feature because with the current functionality of Covey.Town, it is a hassle to assemble in a confined spot, and we think that a dedicated space that keeps communication consistent would help alleviate that. Furthermore, it may be frustrating to communicate locations that don’t have identifying landmarks, so by being able to specify an existing space, this functionality serves as a convening space for your group.
 
 ## User stories and acceptance criteria:
